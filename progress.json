@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:19:15.473Z",
+  "generated_at": "2026-12-20T17:21:04.422Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -206,6 +206,17 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-12-20T17:19:14.660Z",
       "last_pushed_at": "2026-12-20T17:19:14.660Z"
+    },
+    "math:24": {
+      "kind": "math",
+      "id": "24",
+      "title": "Information Theory: Entropy",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/24",
+      "path": "math/0024-information-theory-entropy",
+      "first_solved_at": "2026-12-20T17:21:03.608Z",
+      "last_pushed_at": "2026-12-20T17:21:03.608Z"
     }
   }
 }
