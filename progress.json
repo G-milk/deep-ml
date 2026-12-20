@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:30:21.647Z",
+  "generated_at": "2026-12-20T21:58:55.546Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -380,6 +380,19 @@
       "last_pushed_at": "2026-12-20T19:30:20.938Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:949": {
+      "kind": "problem",
+      "id": "949",
+      "title": "Replace Token Pair in BPE Sequences",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/949",
+      "path": "problems/0949-replace-token-pair-in-bpe-sequences",
+      "first_solved_at": "2026-12-20T21:58:54.802Z",
+      "last_pushed_at": "2026-12-20T21:58:54.802Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
