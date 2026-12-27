@@ -22,18 +22,19 @@ def adam_optimizer(f, grad, x0, learning_rate=0.001, beta1=0.9, beta2=0.999, eps
     param.requires_grad = True
     moment_1 = torch.zeros_like(param, dtype=param.dtype)
     moment_2 = torch.zeros_like(param, dtype=param.dtype)
-    beta_1_t = beta1
-    beta_2_t = beta2
+    beta1_iter = beta1
+    beta2_iter = beta2
     for i in range(num_iterations):
         y = f(param)
         (gradient,) = torch.autograd.grad(outputs=y, inputs=param)
-        print(f"Iteration {i}: Gradient: {gradient}")  # Debugging line
-        moment_1 = moment_1 * beta1 + gradient * (1 - beta1)
-        moment_2 = moment_2 * beta2 + torch.pow(gradient, 2) * (1 - beta2)
+        # gradient = grad(param)
+        moment_1 = moment_1 * beta1_iter + gradient * (1 - beta1_iter)
+        moment_2 = moment_2 * beta2_iter + torch.pow(gradient, 2) * (1 - beta2_iter)
         # bias-corrected moment estimate
-        moment_1_corrected = moment_1 / (1 - beta_1_t)
-        moment_2_corrected = moment_2 / (1 - beta_2_t)
-        beta_1_t *= beta1
-        beta_2_t *= beta2
-        param = param - learning_rate * moment_1_corrected / (torch.sqrt(moment_2_corrected) + epsilon)
+        moment_1_hat = moment_1 / (1 - beta1_iter)
+        moment_2_hat = moment_2 / (1 - beta2_iter)
+        # Update beta values
+        beta1_iter *= beta1
+        beta2_iter *= beta2
+        param = param - learning_rate * moment_1_hat / (torch.sqrt(moment_2_hat) + epsilon)
     return param.detach()
