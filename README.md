@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**35** solved · 29 problems · 0 labs · 6 math · 0 intuition
+**36** solved · 30 problems · 0 labs · 6 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -35,6 +35,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-18 | [solution](problems/0002-transpose-of-a-matrix) |
 | [BPE Encode Text Using Merge Table](https://www.deep-ml.com/problems/950) | medium | 2026-12-20 | [solution](problems/0950-bpe-encode-text-using-merge-table) |
 | [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2026-12-18 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
+| [Chat Template Encoding for Instruct Models](https://www.deep-ml.com/problems/1034) | medium | 2026-12-27 | [solution](problems/1034-chat-template-encoding-for-instruct-models) |
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-12-20 | [solution](problems/0205-entropy-cross-entropy) |
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-12-23 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-19 | [solution](problems/0009-matrix-times-matrix) |
