@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:49:52.269Z",
+  "generated_at": "2026-12-27T21:51:50.216Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -432,6 +432,17 @@
       "last_pushed_at": "2026-12-27T21:49:51.554Z",
       "language": "python",
       "lines": 41
+    },
+    "math:25": {
+      "kind": "math",
+      "id": "25",
+      "title": "KL Divergence",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/25",
+      "path": "math/0025-kl-divergence",
+      "first_solved_at": "2026-12-27T21:51:49.582Z",
+      "last_pushed_at": "2026-12-27T21:51:49.582Z"
     }
   }
 }
