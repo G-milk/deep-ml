@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:16:53.272Z",
+  "generated_at": "2026-12-28T17:41:11.618Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -482,6 +482,19 @@
       "last_pushed_at": "2026-12-27T23:16:52.344Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:795": {
+      "kind": "problem",
+      "id": "795",
+      "title": "Masked Cross-Entropy Loss for Supervised Finetuning",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/795",
+      "path": "problems/0795-masked-cross-entropy-loss-for-supervised-finetuning",
+      "first_solved_at": "2026-12-28T17:41:10.973Z",
+      "last_pushed_at": "2026-12-28T17:41:10.973Z",
+      "language": "python",
+      "lines": 22
     }
   }
 }
