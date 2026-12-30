@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:41:11.618Z",
+  "generated_at": "2026-12-30T17:04:01.653Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -495,6 +495,19 @@
       "last_pushed_at": "2026-12-28T17:41:10.973Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:1067": {
+      "kind": "problem",
+      "id": "1067",
+      "title": "Masked Log-Probability for Sequence Tokens",
+      "difficulty": "medium",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/1067",
+      "path": "problems/1067-masked-log-probability-for-sequence-tokens",
+      "first_solved_at": "2026-12-30T17:04:00.815Z",
+      "last_pushed_at": "2026-12-30T17:04:00.815Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }
