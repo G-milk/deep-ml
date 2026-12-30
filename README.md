@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**41** solved · 35 problems · 0 labs · 6 math · 0 intuition
+**42** solved · 36 problems · 0 labs · 6 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -40,6 +40,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Custom Collate Function for Instruction Finetuning](https://www.deep-ml.com/problems/1065) | medium | 2026-12-27 | [solution](problems/1065-custom-collate-function-for-instruction-finetuning) |
 | [Entropy & Cross-Entropy](https://www.deep-ml.com/problems/205) | medium | 2026-12-20 | [solution](problems/0205-entropy-cross-entropy) |
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2026-12-23 | [solution](problems/0049-implement-adam-optimization-algorithm) |
+| [LoRA: Low-Rank Adaptation Forward Pass](https://www.deep-ml.com/problems/222) | medium | 2026-12-30 | [solution](problems/0222-lora-low-rank-adaptation-forward-pass) |
 | [Mask Instruction Tokens for Loss Computation](https://www.deep-ml.com/problems/1066) | medium | 2026-12-27 | [solution](problems/1066-mask-instruction-tokens-for-loss-computation) |
 | [Masked Cross-Entropy Loss for Supervised Finetuning](https://www.deep-ml.com/problems/795) | medium | 2026-12-28 | [solution](problems/0795-masked-cross-entropy-loss-for-supervised-finetuning) |
 | [Masked Log-Probability for Sequence Tokens](https://www.deep-ml.com/problems/1067) | medium | 2026-12-30 | [solution](problems/1067-masked-log-probability-for-sequence-tokens) |
